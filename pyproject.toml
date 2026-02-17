@@ -1,0 +1,13 @@
+[project]
+name = "lj-mcmc"
+version = "0.1.0"
+description = "LJ38 MCMC sampler"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "numpy",
+  "numba",
+]
+
+[tool.uv]
+package = false
