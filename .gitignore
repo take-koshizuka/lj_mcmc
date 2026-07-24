@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Python bytecode and tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging artifacts
+build/
+dist/
+*.egg-info/
+
+# LJ-38 generated samples, checkpoints, and diagnostics
+/lj38_ground_truth/
+/outputs_lj38/
+

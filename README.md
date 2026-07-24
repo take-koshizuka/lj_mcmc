@@ -77,5 +77,11 @@ python3 /Users/koshizuka/Documents/lj_mcmc/lj_mcmc.py --chains 8 --parallel --wo
 
 ## 短いテスト
 ```
-python3 -m unittest /Users/koshizuka/Documents/lj_mcmc/tests/test_smoke.py
+cd /Users/koshizuka/Documents/lj_mcmc
+python3 -m unittest tests.test_smoke
+```
+
+もしくは:
+```
+python3 /Users/koshizuka/Documents/lj_mcmc/tests/test_smoke.py
 ```
